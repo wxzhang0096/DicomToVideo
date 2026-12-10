@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="SystemLanguage" xml:space="preserve"><value>Windows default</value></data>
+  <data name="Subtitle" xml:space="preserve"><value>Convert multi-frame DICOM to MP4 · Offline · Portable</value></data>
+  <data name="Preview" xml:space="preserve"><value>Image preview</value></data>
+  <data name="PreviewEmpty" xml:space="preserve"><value>Select a file to preview the first frame.</value></data>
+  <data name="Ready" xml:space="preserve"><value>Import DICOM files to get started.</value></data>
+  <data name="AddFiles" xml:space="preserve"><value>＋ Import files</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Import folder</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove selected</value></data>
+  <data name="Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Browse" xml:space="preserve"><value>Browse…</value></data>
+  <data name="Start" xml:space="preserve"><value>Convert</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="OpenOutput" xml:space="preserve"><value>Open output folder</value></data>
+  <data name="Recursive" xml:space="preserve"><value>Include subfolders</value></data>
+  <data name="DestinationPlaceholder" xml:space="preserve"><value>Choose a folder for the videos</value></data>
+  <data name="FileTitle" xml:space="preserve"><value>Select DICOM files</value></data>
+  <data name="FileFilter" xml:space="preserve"><value>DICOM files|*.dcm;*.dicom|All files|*.*</value></data>
+  <data name="FolderTitle" xml:space="preserve"><value>Select a DICOM folder</value></data>
+  <data name="DestinationTitle" xml:space="preserve"><value>Select an output folder</value></data>
+  <data name="Cancelling" xml:space="preserve"><value>Cancelling and removing the partial video…</value></data>
+  <data name="FileColumn" xml:space="preserve"><value>File</value></data>
+  <data name="SizeColumn" xml:space="preserve"><value>Image size</value></data>
+  <data name="FrameColumn" xml:space="preserve"><value>Frames</value></data>
+  <data name="RateColumn" xml:space="preserve"><value>Frame rate</value></data>
+  <data name="StatusColumn" xml:space="preserve"><value>Status</value></data>
+  <data name="PrivacyNote" xml:space="preserve"><value>Video retains visible text and identifiers.</value></data>
+  <data name="Destination" xml:space="preserve"><value>Output folder</value></data>
+  <data name="PlaybackRate" xml:space="preserve"><value>Frame rate</value></data>
+  <data name="AutomaticRate" xml:space="preserve"><value>Automatic (use fallback if missing)</value></data>
+  <data name="ManualRate" xml:space="preserve"><value>Custom fixed rate</value></data>
+  <data name="Summary" xml:space="preserve"><value>Files: {0} · Multi-frame: {1} · Still: {2}</value></data>
+  <data name="ManualRateValue" xml:space="preserve"><value>{0:0.###} custom</value></data>
+  <data name="DefaultRateValue" xml:space="preserve"><value>{0:0.###} fallback</value></data>
+  <data name="NeedsManualRate" xml:space="preserve"><value>Custom rate required</value></data>
+  <data name="OutputDetail" xml:space="preserve"><value>MP4 / H.264 · Odd dimensions padded by 1 px · Duplicate names numbered</value></data>
+  <data name="Scanning" xml:space="preserve"><value>Scanning for DICOM files…</value></data>
+  <data name="StateStill" xml:space="preserve"><value>Still image · Skipped</value></data>
+  <data name="StateWaiting" xml:space="preserve"><value>Ready</value></data>
+  <data name="StateUnreadable" xml:space="preserve"><value>Unreadable DICOM</value></data>
+  <data name="ImportDone" xml:space="preserve"><value>Import complete</value></data>
+  <data name="ImportDoneSkipped" xml:space="preserve"><value>Import complete · Skipped {0} non-image or unreadable files</value></data>
+  <data name="ImportStopped" xml:space="preserve"><value>Import stopped</value></data>
+  <data name="ImportPartial" xml:space="preserve"><value>Some folders could not be read. Imported files are available.</value></data>
+  <data name="PreviewLoading" xml:space="preserve"><value>Loading preview…</value></data>
+  <data name="PreviewInfo" xml:space="preserve"><value>{0} × {1} · Frames: {2}&#10;{3}</value></data>
+  <data name="PreviewStill" xml:space="preserve"><value>Single-frame image</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Preview unavailable for this encoding.</value></data>
+  <data name="Timing_Missing" xml:space="preserve"><value>Frame rate missing</value></data>
+  <data name="Timing_FrameTimeVector" xml:space="preserve"><value>Frame time vector</value></data>
+  <data name="Timing_VariableFrameTimeVector" xml:space="preserve"><value>Variable frame timing</value></data>
+  <data name="Timing_FrameTime" xml:space="preserve"><value>Frame interval</value></data>
+  <data name="Timing_RecommendedDisplayRate" xml:space="preserve"><value>Recommended display rate</value></data>
+  <data name="Timing_CineRate" xml:space="preserve"><value>Cine rate</value></data>
+  <data name="ChooseDestination" xml:space="preserve"><value>Choose an output folder first.</value></data>
+  <data name="DestinationError" xml:space="preserve"><value>The output folder is unavailable.</value></data>
+  <data name="StateConverting" xml:space="preserve"><value>Converting</value></data>
+  <data name="FrameProgress" xml:space="preserve"><value>File {0} / {1} · Frame {2} / {3}</value></data>
+  <data name="StateDone" xml:space="preserve"><value>Done</value></data>
+  <data name="StateCancelled" xml:space="preserve"><value>Cancelled</value></data>
+  <data name="StateFailed" xml:space="preserve"><value>Failed</value></data>
+  <data name="ConvertDone" xml:space="preserve"><value>Videos saved: {0}</value></data>
+  <data name="ConvertDoneFailed" xml:space="preserve"><value>Videos saved: {0} · Failed: {1} · Hover over a failed status for details</value></data>
+  <data name="ConvertCancelled" xml:space="preserve"><value>Cancelled · Videos saved: {0}</value></data>
+  <data name="Error_Unknown" xml:space="preserve"><value>Could not decode or export. Check encoding support, write permissions, and free space.</value></data>
+  <data name="Error_NoPixels" xml:space="preserve"><value>No readable pixel data.</value></data>
+  <data name="Error_FrameCount" xml:space="preserve"><value>Frame count does not match pixel data.</value></data>
+  <data name="Error_FrameDimensions" xml:space="preserve"><value>Decoded frame dimensions do not match.</value></data>
+  <data name="Error_VariableTiming" xml:space="preserve"><value>This file has variable frame timing. Choose Custom fixed rate and convert again.</value></data>
+  <data name="Error_InvalidRate" xml:space="preserve"><value>Enter a frame rate greater than 0 and no higher than 1000.</value></data>
+  <data name="Error_EncoderMissing" xml:space="preserve"><value>The video encoder is missing. Extract the entire ZIP and run the tool again.</value></data>
+  <data name="Error_EncoderStart" xml:space="preserve"><value>Could not start the video encoder.</value></data>
+  <data name="Error_EncoderOutput" xml:space="preserve"><value>The encoder could not finish. Check free space and write permissions.</value></data>
+  <data name="Error_SingleImage" xml:space="preserve"><value>Single-frame images are skipped.</value></data>
+</root>

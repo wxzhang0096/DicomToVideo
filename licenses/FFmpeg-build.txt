@@ -1,0 +1,13 @@
+SHA256: d3541c54e60b3d01b592ad3ebbefdca26f73a50f1effee40a05ae3b96e610455
+
+Build path shown as <build-directory>.
+
+ffmpeg version 7.1.5 Copyright (c) 2000-2026 the FFmpeg developers
+built with 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.50.35728 版
+configuration: --toolchain=msvc --target-os=win64 --arch=x86_64 --prefix='<build-directory>/prefix' --enable-gpl --enable-version3 --enable-static --disable-shared --disable-autodetect --disable-network --disable-doc --disable-debug --disable-everything --disable-ffplay --disable-ffprobe --disable-avdevice --disable-postproc --enable-ffmpeg --enable-libx264 --enable-protocol='file,pipe' --enable-demuxer='rawvideo,mov' --enable-muxer='mp4,mov,framehash,rawvideo,null' --enable-decoder='rawvideo,h264' --enable-encoder='libx264,rawvideo,wrapped_avframe' --enable-parser=h264 --enable-filter='format,pad,scale,setsar'
+libavutil      59. 39.100 / 59. 39.100
+libavcodec     61. 19.101 / 61. 19.101
+libavformat    61.  7.103 / 61.  7.103
+libavfilter    10.  5.100 / 10.  5.100
+libswscale      8.  3.100 /  8.  3.100
+libswresample   5.  3.100 /  5.  3.100

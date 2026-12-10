@@ -1,0 +1,26 @@
+DICOM to Video
+
+The application's own licensing decision is deferred. This does not change any third-party license.
+
+Runtime and libraries:
+- .NET 10 Windows Desktop / runtime: MIT and bundled third-party notices.
+- fo-dicom 5.2.6 and fo-dicom.Codecs 5.16.7: Microsoft Public License (MS-PL).
+  https://github.com/fo-dicom/fo-dicom/tree/5.2.6
+  https://github.com/Efferent-Health/fo-dicom.Codecs
+- The DICOM codecs are based in part on the work of the Independent JPEG Group.
+  See fo-dicom-codecs.txt for the Independent JPEG Group, OpenJPEG and CharLS notices.
+- OpenJPH and CommunityToolkit dependencies: see their accompanying notices.
+- Microsoft Visual C++ runtime DLLs are redistributable runtime components under Microsoft's terms.
+
+External encoder (separate executable, not linked to the application):
+FFmpeg 7.1.5 with x264 commit 31e19f92f00c7003fa115047ce50978bc98c3a0d.
+Copyright (c) FFmpeg contributors and the x264 project.
+The encoder is distributed under GPLv3 or later. x264 itself is GPLv2 or later.
+See FFmpeg-GPL-3.0.txt, x264-COPYING.txt and FFmpeg-build.txt.
+
+Matching source archives and the build recipe are in FFmpeg-encoder-source-v0.1.1.zip:
+https://github.com/wxzhang0096/DicomToVideo/releases/tag/v0.1.1
+
+Upstream sources:
+https://github.com/FFmpeg/FFmpeg/tree/n7.1.5
+https://code.videolan.org/videolan/x264/-/tree/31e19f92f00c7003fa115047ce50978bc98c3a0d

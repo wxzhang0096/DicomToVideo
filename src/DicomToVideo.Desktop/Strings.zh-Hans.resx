@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Language" xml:space="preserve"><value>语言</value></data>
+  <data name="SystemLanguage" xml:space="preserve"><value>跟随 Windows</value></data>
+  <data name="Subtitle" xml:space="preserve"><value>多帧 DICOM 转 MP4 · 离线运行 · 免安装</value></data>
+  <data name="Preview" xml:space="preserve"><value>图像预览</value></data>
+  <data name="PreviewEmpty" xml:space="preserve"><value>选择文件以预览第一帧。</value></data>
+  <data name="Ready" xml:space="preserve"><value>导入 DICOM 文件开始转换。</value></data>
+  <data name="AddFiles" xml:space="preserve"><value>＋ 导入文件</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>导入文件夹</value></data>
+  <data name="Remove" xml:space="preserve"><value>移除所选</value></data>
+  <data name="Clear" xml:space="preserve"><value>清空</value></data>
+  <data name="Browse" xml:space="preserve"><value>浏览…</value></data>
+  <data name="Start" xml:space="preserve"><value>开始转换</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="OpenOutput" xml:space="preserve"><value>打开输出文件夹</value></data>
+  <data name="Recursive" xml:space="preserve"><value>包含子文件夹</value></data>
+  <data name="DestinationPlaceholder" xml:space="preserve"><value>选择视频输出文件夹</value></data>
+  <data name="FileTitle" xml:space="preserve"><value>选择 DICOM 文件</value></data>
+  <data name="FileFilter" xml:space="preserve"><value>DICOM 文件|*.dcm;*.dicom|所有文件|*.*</value></data>
+  <data name="FolderTitle" xml:space="preserve"><value>选择 DICOM 文件夹</value></data>
+  <data name="DestinationTitle" xml:space="preserve"><value>选择输出文件夹</value></data>
+  <data name="Cancelling" xml:space="preserve"><value>正在取消并清理未完成的视频…</value></data>
+  <data name="FileColumn" xml:space="preserve"><value>文件</value></data>
+  <data name="SizeColumn" xml:space="preserve"><value>图像尺寸</value></data>
+  <data name="FrameColumn" xml:space="preserve"><value>帧数</value></data>
+  <data name="RateColumn" xml:space="preserve"><value>帧率</value></data>
+  <data name="StatusColumn" xml:space="preserve"><value>状态</value></data>
+  <data name="PrivacyNote" xml:space="preserve"><value>视频保留画面中的文字与身份信息。</value></data>
+  <data name="Destination" xml:space="preserve"><value>输出位置</value></data>
+  <data name="PlaybackRate" xml:space="preserve"><value>帧率设置</value></data>
+  <data name="AutomaticRate" xml:space="preserve"><value>自动读取（缺失时使用右侧值）</value></data>
+  <data name="ManualRate" xml:space="preserve"><value>自定义固定帧率</value></data>
+  <data name="Summary" xml:space="preserve"><value>{0} 个文件 · {1} 段视频 · {2} 张静态图像</value></data>
+  <data name="ManualRateValue" xml:space="preserve"><value>{0:0.###} 自定义</value></data>
+  <data name="DefaultRateValue" xml:space="preserve"><value>{0:0.###} 默认</value></data>
+  <data name="NeedsManualRate" xml:space="preserve"><value>需自定义帧率</value></data>
+  <data name="OutputDetail" xml:space="preserve"><value>MP4 / H.264 · 奇数边长补 1 像素 · 同名文件自动加序号</value></data>
+  <data name="Scanning" xml:space="preserve"><value>正在扫描 DICOM 文件…</value></data>
+  <data name="StateStill" xml:space="preserve"><value>静态图像 · 已跳过</value></data>
+  <data name="StateWaiting" xml:space="preserve"><value>等待转换</value></data>
+  <data name="StateUnreadable" xml:space="preserve"><value>无法读取 DICOM</value></data>
+  <data name="ImportDone" xml:space="preserve"><value>导入完成</value></data>
+  <data name="ImportDoneSkipped" xml:space="preserve"><value>导入完成 · 跳过 {0} 个非图像或无法读取的文件</value></data>
+  <data name="ImportStopped" xml:space="preserve"><value>已停止导入</value></data>
+  <data name="ImportPartial" xml:space="preserve"><value>部分文件夹无法读取，已保留成功导入的文件。</value></data>
+  <data name="PreviewLoading" xml:space="preserve"><value>正在加载预览…</value></data>
+  <data name="PreviewInfo" xml:space="preserve"><value>{0} × {1} · {2} 帧&#10;{3}</value></data>
+  <data name="PreviewStill" xml:space="preserve"><value>单帧图像</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>无法预览此图像编码。</value></data>
+  <data name="Timing_Missing" xml:space="preserve"><value>未提供帧率</value></data>
+  <data name="Timing_FrameTimeVector" xml:space="preserve"><value>帧间隔序列</value></data>
+  <data name="Timing_VariableFrameTimeVector" xml:space="preserve"><value>可变帧间隔</value></data>
+  <data name="Timing_FrameTime" xml:space="preserve"><value>帧间隔</value></data>
+  <data name="Timing_RecommendedDisplayRate" xml:space="preserve"><value>建议播放帧率</value></data>
+  <data name="Timing_CineRate" xml:space="preserve"><value>动态播放帧率</value></data>
+  <data name="ChooseDestination" xml:space="preserve"><value>请先选择输出位置。</value></data>
+  <data name="DestinationError" xml:space="preserve"><value>无法使用该输出位置。</value></data>
+  <data name="StateConverting" xml:space="preserve"><value>正在转换</value></data>
+  <data name="FrameProgress" xml:space="preserve"><value>文件 {0} / {1} · 帧 {2} / {3}</value></data>
+  <data name="StateDone" xml:space="preserve"><value>完成</value></data>
+  <data name="StateCancelled" xml:space="preserve"><value>已取消</value></data>
+  <data name="StateFailed" xml:space="preserve"><value>失败</value></data>
+  <data name="ConvertDone" xml:space="preserve"><value>已保存 {0} 段视频</value></data>
+  <data name="ConvertDoneFailed" xml:space="preserve"><value>已保存 {0} 段视频 · 失败 {1} 个 · 将鼠标移到状态上查看原因</value></data>
+  <data name="ConvertCancelled" xml:space="preserve"><value>已取消 · 保留已完成的 {0} 段视频</value></data>
+  <data name="Error_Unknown" xml:space="preserve"><value>无法解码或输出。请检查编码支持、写入权限和可用空间。</value></data>
+  <data name="Error_NoPixels" xml:space="preserve"><value>没有可读取的像素数据。</value></data>
+  <data name="Error_FrameCount" xml:space="preserve"><value>帧数与像素数据不一致。</value></data>
+  <data name="Error_FrameDimensions" xml:space="preserve"><value>解码后的帧尺寸不一致。</value></data>
+  <data name="Error_VariableTiming" xml:space="preserve"><value>此文件的帧间隔会变化。请选择「自定义固定帧率」后再次转换。</value></data>
+  <data name="Error_InvalidRate" xml:space="preserve"><value>请输入大于 0 且不超过 1000 的帧率。</value></data>
+  <data name="Error_EncoderMissing" xml:space="preserve"><value>找不到视频编码器。请完整解压 ZIP 后重新运行。</value></data>
+  <data name="Error_EncoderStart" xml:space="preserve"><value>无法启动视频编码器。</value></data>
+  <data name="Error_EncoderOutput" xml:space="preserve"><value>编码未完成。请检查可用空间和写入权限。</value></data>
+  <data name="Error_SingleImage" xml:space="preserve"><value>单帧图像会跳过。</value></data>
+</root>
